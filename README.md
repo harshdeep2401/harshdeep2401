@@ -17,7 +17,7 @@ Tech Lead @Glyptika Studios · AI/ML Engineer · Backend · ENC @ TIET '27
 
 ## 🔨 What I'm building
 
-**{Local Procedure Manual](https://github.com/GlyptikaStudiosLLP/Local-procedure-manual) — Offline RAG for the Indian Army**
+**[Local Procedure Manual](https://github.com/GlyptikaStudiosLLP/Local-procedure-manual) — Offline RAG for the Indian Army**
 Air-gapped retrieval system indexing 15,000–20,000 pages of defense manuals.
 Runs fully offline on quantized 7B LLMs · 2–5s end-to-end latency · Precision@5 >85%
 `SentenceTransformers` `FAISS` `LLM` `Offline` `RAG`
