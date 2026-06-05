@@ -17,17 +17,17 @@ Tech Lead @Glyptika Studios · AI/ML Engineer · Backend · ENC @ TIET '27
 
 ## 🔨 What I'm building
 
-**[VIDHI-DAS](https://github.com/harshdeep2401) — Offline RAG for the Indian Army**
+**{Local Procedure Manual](https://github.com/GlyptikaStudiosLLP/Local-procedure-manual) — Offline RAG for the Indian Army**
 Air-gapped retrieval system indexing 15,000–20,000 pages of defense manuals.
 Runs fully offline on quantized 7B LLMs · 2–5s end-to-end latency · Precision@5 >85%
 `SentenceTransformers` `FAISS` `LLM` `Offline` `RAG`
 
-**[XPLOR](https://github.com/harshdeep2401) — AI-driven 2D → 3D Reconstruction**
+**[XPLOR](https://github.com/harshdeep2401/xplor) — AI-driven 2D → 3D Reconstruction**
 Cuts residential CAD-to-VR turnaround from 2–5 days → 5–15 min (~85–90% effort reduction).
 10+ LOIs secured. Built for real-estate developers.
 `Computer Vision` `PyTorch` `Unreal Engine` `VR`
 
-**[Frosh](https://github.com/harshdeep2401) — TIET Campus Onboarding App**
+**[Frosh](https://github.com/harshdeep2401/APP-REPO) — TIET Campus Onboarding App**
 Flutter + Firebase app · 3,000+ users · 900+ peak concurrent during orientation events
 `Flutter` `Firebase` `Dart`
 
