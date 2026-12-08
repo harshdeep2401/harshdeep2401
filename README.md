@@ -22,7 +22,7 @@ Air-gapped retrieval system indexing 15,000–20,000 pages of defense manuals.
 Runs fully offline on quantized 7B LLMs · 2–5s end-to-end latency · Precision@5 >85%
 `SentenceTransformers` `FAISS` `LLM` `Offline` `RAG`
 
-**[XPLOR](https://github.com/harshdeep2401/xplor) — AI-driven 2D → 3D Reconstruction**
+**[XPLOR](https://github.com/harshdeep2401/xplor) — AI-driven 2D → 3D Reconstruction** · [Live Demo](https://xplor-w7k1.onrender.com/)
 Cuts residential CAD-to-VR turnaround from 2–5 days → 5–15 min (~85–90% effort reduction).
 10+ LOIs secured. Built for real-estate developers.
 `Computer Vision` `PyTorch` `Unreal Engine` `VR`
